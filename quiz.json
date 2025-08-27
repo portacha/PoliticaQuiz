@@ -1,0 +1,86 @@
+[
+  {
+    "section": "A) Economía — Izquierda ↔ Derecha",
+    "slugSection": "A",
+    "questions": [
+      "El Estado debe garantizar empleo a quien no lo encuentre en el mercado.",
+      "Impuestos progresivos altos a grandes patrimonios reducen desigualdad de forma deseable.",
+      "Las empresas públicas en sectores estratégicos suelen funcionar mejor que las privadas.",
+      "Sindicatos fuertes equilibran el poder del capital.",
+      "Privatizar servicios públicos normalmente mejora la eficiencia.",
+      "Aranceles bajos y libre comercio benefician más que el proteccionismo.",
+      "Un salario mínimo muy alto termina destruyendo empleo.",
+      "Vales/cheques educacionales y privatización parcial en salud elevan la calidad."
+    ]
+  },
+  {
+    "section": "B) Libertades civiles/orden — Libertario ↔ Autoritario",
+    "slugSection": "B",
+    "questions": [
+      "Para combatir crimen, es aceptable ampliar la vigilancia masiva (cámaras, metadatos).",
+      "La policía debería poder hacer detenciones preventivas en \"zonas calientes\".",
+      "Penalizar ofensas a la bandera y símbolos nacionales protege la cohesión social.",
+      "El discurso ofensivo debe ser regulado por el Estado.",
+      "La legalización de drogas reduce violencia y debe implementarse.",
+      "El derecho a protestar debe primar incluso si bloquea vías.",
+      "La privacidad digital importa más que la seguridad nacional en la mayoría de casos.",
+      "El Estado no debe decir a adultos cómo vivir (sexo, moral, estilo de vida)."
+    ]
+  },
+  {
+    "section": "C) Cultura — Progresista ↔ Conservador",
+    "slugSection": "C",
+    "questions": [
+      "La acción afirmativa (cupos) es necesaria para acelerar igualdad.",
+      "El matrimonio igualitario y derechos LGBT deben ampliarse.",
+      "La identidad de género debe ser reconocida legalmente.",
+      "El orden y la tradición familiar son la base irrenunciable de la sociedad.",
+      "La inmigración enriquece y debería facilitarse.",
+      "Los símbolos religiosos en espacios públicos deben limitarse.",
+      "La escuela debe enfatizar disciplina y patriotismo.",
+      "Los cambios culturales rápidos generan más beneficios que daños."
+    ]
+  },
+  {
+    "section": "D) Globalización/soberanía — Cosmopolita ↔ Soberanista",
+    "slugSection": "D",
+    "questions": [
+      "Ceder ciertas competencias a organismos supranacionales ayuda a resolver problemas globales.",
+      "Los tratados comerciales deben priorizar estándares globales sobre preferencias nacionales.",
+      "Las fronteras deben ser más estrictas para proteger empleo local.",
+      "La política exterior debe enfocarse primero en intereses nacionales antes que en valores universales.",
+      "La ONU y organismos multilaterales son clave para la paz y la coordinación.",
+      "Las remesas y la diáspora fortalecen al país.",
+      "La soberanía energética justifica limitar inversión extranjera.",
+      "La \"intervención humanitaria\" suele ser un pretexto y debe evitarse."
+    ]
+  },
+  {
+    "section": "E) Ecología y crecimiento — Verde ↔ Productivista",
+    "slugSection": "E",
+    "questions": [
+      "Un impuesto al carbono es imprescindible aunque encarezca la energía.",
+      "Deben prohibirse nuevas explotaciones petroleras.",
+      "La energía nuclear debe expandirse aunque enfrente oposición local.",
+      "Una evaluación ambiental negativa debe poder frenar proyectos aunque genere pérdidas.",
+      "Crecer 5% aunque suban emisiones es aceptable.",
+      "Las áreas naturales protegidas deben prevalecer sobre infraestructura.",
+      "La agricultura intensiva con transgénicos es clave contra el hambre.",
+      "Las ciudades deben limitar el auto privado aunque afecte a negocios."
+    ]
+  },
+  {
+    "section": "F) Tecnología y riesgo — Precautorio ↔ Tecno-optimista",
+    "slugSection": "F",
+    "questions": [
+      "La IA debe regularse estrictamente antes de su despliegue masivo.",
+      "La privacidad de datos es un derecho que debe limitar ciertos modelos de negocio.",
+      "Cripto y DeFi empoderan a la ciudadanía frente a bancos y Estado.",
+      "El reconocimiento facial en espacios públicos debe prohibirse.",
+      "Debemos acelerar edición genética para salud y agricultura.",
+      "La automatización que sustituye empleos es un costo asumible por productividad.",
+      "Los riesgos existenciales de la IA justifican moratorias temporales.",
+      "Los datos de salud anonimizados pueden usarse sin consentimiento si hay beneficio público."
+    ]
+  }
+]
